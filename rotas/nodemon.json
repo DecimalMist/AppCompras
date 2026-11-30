@@ -1,0 +1,10 @@
+{
+    "env" : {
+     "MYSQL_USER": "root",
+     "MYSQL_PASSWORD": "PedroDecimal70@",
+     "MYSQL_HOST": "localhost",
+     "MYSQL_DATABASE": "app_compras",
+     "MYSQL_PORT": 3306
+}
+
+}

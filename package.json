@@ -1,0 +1,26 @@
+{
+  "name": "appcompras",
+  "version": "1.0.0",
+  "description": "App de compras",
+  "keywords": [
+    "APPCompras"
+  ],
+  "license": "ISC",
+  "author": "Pedro",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.4.0",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "morgan": "^1.12.1",
+    "mysql2": "^3.25.0",
+    "nodemon": "^3.1.14",
+    "save": "^2.9.0",
+    "save-dev": "^0.0.1-security"
+  }
+}
